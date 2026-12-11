@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Word drafts / temporary office files
+*.docx
+~$*.docx
+
+# OS junk files
+.DS_Store
+Thumbs.db
+desktop.ini
