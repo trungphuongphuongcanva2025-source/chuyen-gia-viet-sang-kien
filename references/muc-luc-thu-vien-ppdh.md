@@ -1,7 +1,7 @@
 # Mục lục Thư viện Phương pháp & Hình thức Tổ chức Dạy học Tích cực
 
 **Vị trí trong Thư viện hợp nhất**: `references/muc-luc-thu-vien-ppdh.md` (các file chi tiết lưu tại `references/phuong-phap-day-hoc/`)
-**Cập nhật thư viện gần nhất**: 2026-12-11
+**Cập nhật thư viện gần nhất**: 2026-12-13
 **Chu kỳ rà soát định kỳ**: 7 ngày/lần (1 tuần/lần)
 **Cấp độ ưu tiên**: Tiểu học (ưu tiên cao nhất), hỗ trợ đầy đủ THCS và THPT
 **Tiêu chí sàng lọc bắt buộc**: Mọi phương pháp, kỹ thuật và hình thức tổ chức trong thư viện **phải phát huy được tính tự giác, chủ động, tích cực của học sinh** (lấy học sinh làm trung tâm, tối ưu thời gian tự khám phá, thực hành, tương tác và tự đánh giá).
@@ -23,6 +23,7 @@
 | 11 | Kể chuyện số kết hợp Sơ đồ trực quan | Digital Storytelling & Visual Story Mapping | Phương pháp dạy học / Kỹ thuật dạy học | Tiểu học (Hỗ trợ THCS, THPT) | `phuong-phap-day-hoc/ke-chuyen-so-so-do-truc-quan.md` | Đã hoàn thiện | 2026-12-08 |
 | 12 | Dạy học khám phá khoa học theo mô hình 5E tích hợp công cụ số | 5E Instructional Model for Digital-Enhanced Inquiry Science | Phương pháp dạy học / Hình thức tổ chức | THCS, THPT | `phuong-phap-day-hoc/day-hoc-kham-pha-5e-tich-hop-cong-cu-so.md` | Đã hoàn thiện | 2026-12-11 |
 | 13 | Phương pháp dạy học trực quan theo mô hình CPA | Concrete – Pictorial – Abstract (CPA) Approach | Phương pháp dạy học | Tiểu học | `phuong-phap-day-hoc/phuong-phap-truc-quan-cpa.md` | Đã hoàn thiện | 2026-12-11 |
+| 14 | Dạy học thông qua trò chơi vận động | Movement-Based Learning / Kinesthetic Math Games | Phương pháp dạy học / Hình thức tổ chức | Tiểu học | `phuong-phap-day-hoc/day-hoc-thong-qua-tro-choi-van-dong.md` | Đã hoàn thiện | 2026-12-13 |
 
 ## Quy ước trạng thái
 
@@ -40,3 +41,4 @@
 - **2026-12-08 (hợp nhất)**: Hợp nhất trọn bộ Thư viện Phương pháp dạy học vào Thư viện hợp nhất `references/` của Skill duy nhất `chuyen-gia-viet-sang-kien` (đồng bộ cả bản hệ thống và bản thư mục dự án), bổ sung tiêu chí sàng lọc bắt buộc phát huy tính tự giác, chủ động, tích cực của học sinh.
 - **2026-12-11**: Bổ sung và hoàn thiện STT 12 (`day-hoc-kham-pha-5e-tich-hop-cong-cu-so.md` — Dạy học khám phá khoa học theo mô hình 5E tích hợp công cụ số, ưu tiên THCS & THPT) theo duyệt của người dùng. Tổng cộng đạt 09/12 phương pháp đã hoàn thiện.
 - **2026-12-11 (đợt 2)**: Bổ sung và hoàn thiện STT 13 (`phuong-phap-truc-quan-cpa.md` — Phương pháp dạy học trực quan theo mô hình CPA, ưu tiên Tiểu học) phục vụ đề tài Toán lớp 2 theo duyệt của người dùng. Tổng cộng đạt 10/13 phương pháp đã hoàn thiện.
+- **2026-12-13**: Bổ sung và hoàn thiện STT 14 (`day-hoc-thong-qua-tro-choi-van-dong.md` — Dạy học thông qua trò chơi vận động, ưu tiên Tiểu học) phục vụ đề tài Toán lớp 2 theo mô hình trạm theo duyệt của người dùng. Tổng cộng đạt 11/14 phương pháp đã hoàn thiện.
